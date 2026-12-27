@@ -48,7 +48,7 @@ jobs:
           printf 'Verified Bazzite base: `%s`\n' "$base" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Build Custom Image
-        uses: blue-build/github-action@141f3f31c0f717d697be0bde0ae1660400ffd8e7 # v1.14.2
+        uses: blue-build/github-action@27cfbb056d0061164c7868fa277f90d394c7e91b # v1.15.0
         with:
           recipe: ${{ matrix.recipe }}
           skip_checkout: true
